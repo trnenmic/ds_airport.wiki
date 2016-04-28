@@ -1,0 +1,1 @@
+We shall be victorious in our struggle agains the mighty CTU!
